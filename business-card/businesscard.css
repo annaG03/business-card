@@ -1,0 +1,72 @@
+/* TO COMMENT SHORTCUT: CTRL + K + C */
+.body {
+    margin: 20px;
+    /*This should apply to everything 
+    BUT somewhere else (very likely in another CSS file like styles.css, styles2.css, etc.)
+    there is another font-family rule that overrides it.
+    f two rules have same specificity,
+        the one loaded last wins. Example: <link rel="stylesheet" href="businesscard.css"><link rel="stylesheet" href="styles.css">If both have: body {
+            font-family: ...
+        }
+    
+    
+        ➡️ styles.css wins because it loads later.
+    */
+}
+
+.img {
+    width: 180px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    /*
+    If I want to differeniate the margins I can write in this mode: 
+    "margin: 10px 20px 30px 40px( top right bottom left, think about the CLOCK)"
+    If I have margint-top and bottom 10px and margin right/left auto, I can write as: "margin: 10px auto(top/bottom right/left, think about asses Vertical and Horizontal)" */
+    padding: 20px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    display: flex;
+    /* AWARE that flex box if called for an entire class will make evry element that is a DIRECT CHILD( can be the div or h, buttin etc. into a column, so it might not be the best choice for this layout */
+    justify-content: space-around;
+    text-align: center;
+    background-color: rgb(163, 255, 204);
+    color: black;
+    border-bottom: 10px solid rgb(81, 94, 91);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/*FONTS are IMPORANT::
+For the communicatin between client and server
+The server needs html,css,js,assets and FONTS
+if the font is not available on the client machine, it will substitute a DEFAULT, the "safe" one font
+
+
+font-family: Verdana,
+Geneva,
+Tahoma,
+sans-serif;
+/*if the server doesn't find Verdana for ex. it will try Geneva, if not Tahoma, if not the generic sans-serif 
+
+THERE ARE 2 MAIN TYPES OF FONTS:
+1. SERIF FONTS: have little "feet" at the end of each letter
+2. SANS-SERIF FONTS: do not have "feet" at the end of each letter
+
+*/
+
+
+/*UTILIY CLASS a class that can be applied to any element to give it a specific style */
+/*
+.border-blue {
+    border: 1px solid rgb(81, 94, 91);
+}*/
+
+/* CSS INHERITANCE:
+-when a child element takes on the style of a parent element 
+-permits DRYer code, dont' repert yourself
+-fewer bugs
+-more efficient
+
+The inheritance can be used upon "body" and other elements below
+Not every property is inherited(search) */
